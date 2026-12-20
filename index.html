@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AnasSMP — History</title>
+<meta name="description" content="The history of AnasSMP, a Minecraft server, across four seasons.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #666666;
+    --line: #dddddd;
+    --accent: #2f7d32;
+    --box: #f3f3f3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212;
+      --text: #e8e8e8;
+      --muted: #9a9a9a;
+      --line: #333333;
+      --accent: #6fcf73;
+      --box: #1c1c1c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 20px 20px 0;
+  }
+  header strong { font-weight: 600; }
+  a { color: var(--accent); }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 2.4rem; line-height: 1.15; margin: 0 0 12px; }
+  .lead { color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 56px; padding: 0; list-style: none; }
+  .jump a {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    text-decoration: none;
+    color: var(--text);
+  }
+  .jump a:hover, .jump a:focus-visible { border-color: var(--accent); color: var(--accent); }
+  h2 { font-size: 1.4rem; margin: 0 0 24px; }
+
+  .timeline { position: relative; margin: 0; padding: 0 0 0 28px; list-style: none; }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 5px; top: 8px; bottom: 8px;
+    width: 2px;
+    background: var(--line);
+  }
+  .season { position: relative; padding-bottom: 56px; scroll-margin-top: 20px; }
+  .season:last-child { padding-bottom: 0; }
+  .season::before {
+    content: "";
+    position: absolute;
+    left: -28px; top: 9px;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 4px var(--bg);
+  }
+  .season h3 { font-size: 1.25rem; margin: 0 0 4px; }
+  .when { color: var(--muted); margin: 0 0 16px; font-size: 0.95rem; }
+  .season p { margin: 0 0 16px; max-width: 65ch; }
+
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 20px; }
+  figure { margin: 0; }
+  figure img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+    background: var(--box);
+  }
+  figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 6px; }
+
+  footer { max-width: 720px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <strong>AnasSMP</strong>
+</header>
+
+<main>
+  <h1>AnasSMP History</h1>
+  <p class="lead">A Minecraft server that has run for four seasons. Pick a season to jump to its story.</p>
+
+  <ul class="jump">
+    <li><a href="#season-1">Season 1</a></li>
+    <li><a href="#season-2">Season 2</a></li>
+    <li><a href="#season-3">Season 3</a></li>
+    <li><a href="#season-4">Season 4</a></li>
+  </ul>
+
+  <h2>Timeline</h2>
+  <ol class="timeline">
+
+    <!-- ============ SEASON 1 ============ -->
+    <li class="season" id="season-1">
+      <h3>AnasSMP Season 1</h3>
+      <p class="when">Start date to end date (edit this line)</p>
+      <p>Write the story of Season 1 here. Replace this text with one long paragraph about how the season started, who played, what was built, and how it ended.</p>
+      <div class="shots">
+        <figure>
+          <img src="images/season1-1.png" alt="Season 1 screenshot 1" loading="lazy">
+          <figcaption>Caption for Season 1 screenshot 1</figcaption>
+        </figure>
+        <figure>
+          <img src="images/season1-2.png" alt="Season 1 screenshot 2" loading="lazy">
+          <figcaption>Caption for Season 1 screenshot 2</figcaption>
+        </figure>
+      </div>
+    </li>
+
+    <!-- ============ SEASON 2 ============ -->
+    <li class="season" id="season-2">
+      <h3>AnasSMP Season 2</h3>
+      <p class="when">Start date to end date (edit this line)</p>
+      <p>Write the story of Season 2 here. Replace this text with one long paragraph about how the season started, who played, what was built, and how it ended.</p>
+      <div class="shots">
+        <figure>
+          <img src="images/season2-1.png" alt="Season 2 screenshot 1" loading="lazy">
+          <figcaption>Caption for Season 2 screenshot 1</figcaption>
+        </figure>
+        <figure>
+          <img src="images/season2-2.png" alt="Season 2 screenshot 2" loading="lazy">
+          <figcaption>Caption for Season 2 screenshot 2</figcaption>
+        </figure>
+      </div>
+    </li>
+
+    <!-- ============ SEASON 3 ============ -->
+    <li class="season" id="season-3">
+      <h3>AnasSMP Season 3</h3>
+      <p class="when">Start date to end date (edit this line)</p>
+      <p>Write the story of Season 3 here. Replace this text with one long paragraph about how the season started, who played, what was built, and how it ended.</p>
+      <div class="shots">
+        <figure>
+          <img src="images/season3-1.png" alt="Season 3 screenshot 1" loading="lazy">
+          <figcaption>Caption for Season 3 screenshot 1</figcaption>
+        </figure>
+        <figure>
+          <img src="images/season3-2.png" alt="Season 3 screenshot 2" loading="lazy">
+          <figcaption>Caption for Season 3 screenshot 2</figcaption>
+        </figure>
+      </div>
+    </li>
+
+    <!-- ============ SEASON 4 ============ -->
+    <li class="season" id="season-4">
+      <h3>AnasSMP Season 4</h3>
+      <p class="when">Start date to present (edit this line)</p>
+      <p>Write the story of Season 4 here. Replace this text with one long paragraph about how the season started, who played, what was built, and where it stands now.</p>
+      <div class="shots">
+        <figure>
+          <img src="images/season4-1.png" alt="Season 4 screenshot 1" loading="lazy">
+          <figcaption>Caption for Season 4 screenshot 1</figcaption>
+        </figure>
+        <figure>
+          <img src="images/season4-2.png" alt="Season 4 screenshot 2" loading="lazy">
+          <figcaption>Caption for Season 4 screenshot 2</figcaption>
+        </figure>
+      </div>
+    </li>
+
+  </ol>
+</main>
+
+<footer>AnasSMP is a private Minecraft server by LwkFurina, AeilMClol and other builders</footer>
+
+</body>
+</html>
